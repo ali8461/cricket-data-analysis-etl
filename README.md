@@ -74,17 +74,3 @@ The script demonstrates several key PySpark functionalities:
   * **Spark SQL**: Creating temporary views with `createOrReplaceTempView` and running SQL queries for complex aggregations and joins.
 
 -----
-
-### Screenshots of Visualizations
-
------
-
-### Contribution
-
-Feel free to fork this repository, add new analyses, or improve the visualizations. Pull requests are welcome\!
-
------
-
-### License
-
-This project is open-sourced under the MIT license.
